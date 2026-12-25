@@ -16,14 +16,14 @@ Press `/` and type. Search looks at names, tags, folders, part names, material n
 | `"paper punch"` | Exactly that phrase |
 | `truck -wheel` | Trucks, without anything that mentions a wheel |
 | `tag:vehicle` | Anything with that tag |
-| `kind:model` | One kind: `model`, `playable`, `blender`, `material` or `texture` |
+| `kind:model` | One kind: `model`, `playable`, `map`, `audio`, `blender`, `material` or `texture` |
 | `game:storm` | One game, by any part of its name |
 | `category:building` | One category |
 | `status:approved` | One status |
 | `format:glb` | One file type |
 | `part:wheel` | Models with a part of that name |
 | `material:chrome` | Models with a material of that name |
-| `is:unused` | Also `is:used`, `is:favorite`, `is:animated` |
+| `is:unused` | Also `is:used`, `is:favorite`, `is:animated`, `is:downloaded` |
 
 Mix them: `tag:vehicle -tanker kind:model`.
 
@@ -36,20 +36,23 @@ Lexicon tags every asset by itself, from what the asset is. You see them in gray
 | Anything | Its kind, category, file type, and useful words from its name and folders |
 | Models | `low poly`, `high poly`, `animated`, `rigged`, `textured`, `has skins` |
 | Playables | `playable`, `working code`, `has tests`, `3d` |
+| Sounds and music | `sound effect`, `music`, `voice`, `loop`, `mono`, `stereo`, `short`, `long`, `master` |
 | Materials | A color such as `red` or `brown`, `metallic`, `glossy`, `matte`, `transparent`, `glowing` |
 | Textures | `normal map`, `color map`, `roughness map`, and size as `1k`, `2k`, `4k` or `8k` |
 
-`low poly` means under 5,000 triangles, and `high poly` means over 100,000.
+`low poly` means under 5,000 triangles, and `high poly` means over 100,000. A `short` sound is under 2 seconds, and a `long` one is a minute or more.
 
 Automatic tags follow the asset. If a model gains an animation, it gains the tag. The tags you add are kept apart, shown first, and count for more in search. See [Organizing](Organizing) for adding your own.
 
 ## Categories
 
-Lexicon also gives most assets one category, such as vehicle, character, building, nature, weapon, furniture or prop. It works this out from names and folders. To teach it your game's own words, use `categories` in [Adding Games](Adding-Games#every-setting-for-a-game).
+Lexicon also gives most assets one category, such as vehicle, character, building, nature, weapon, furniture or prop. It works this out from names and folders. To teach it your game's own words, use `categories` in [Adding Games](Adding-Games#every-setting-for-a-game), then scan the game again.
+
+In the window, **Categories** in the list on the left shows them for whatever you are looking at. **Uncategorized** holds the rest.
 
 ## Narrowing and sorting
 
-The buttons under the search bar narrow the list. The menu beside the search bar sorts by best match, last changed, newest, name, largest file or most triangles.
+The buttons under the search bar narrow the list. The menu beside the search bar sorts by best match, last changed, newest, name, largest file, most triangles or longest sound.
 
 ## From the command line, a script or an agent
 
